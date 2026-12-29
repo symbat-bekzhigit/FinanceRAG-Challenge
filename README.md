@@ -1,4 +1,4 @@
-# FinanceRAG-Challenge
+# FinanceRAG
 
 ## Description: 
 The Financial RAG Challenge aims to advance RAG systems that can efficiently handle large-scale financial documents. Participants are tasked with building a system that can retrieve relevant contexts from extensive financial datasets. In doing so, they must demonstrate the ability to handle real-world challenges, including financial terminology, industry-specific language, and numerical data. 
